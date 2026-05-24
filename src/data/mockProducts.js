@@ -6,8 +6,8 @@ export const products = [
     brand: "MOZA",
     category: "Steering Wheel",
     images: [
-      "public/moza fsr 2/moza fsr front.jpeg",
-      "public/moza fsr 2/moza fsr back.jpeg" 
+      "/moza fsr 2/moza fsr front.jpeg",
+      "/moza fsr 2/moza fsr back.jpeg" 
     ],
     sale: false,
     originalPrice: null,
@@ -19,8 +19,8 @@ export const products = [
     brand: "SIMAGIC",
     category: "Steering Wheel",
     images: [
-      "public/simagic gt neo/simagic gt neo front.png",
-      "public/simagic gt neo/simagic gt neo rotate.png" 
+      "/simagic gt neo/simagic gt neo front.png",
+      "/simagic gt neo/simagic gt neo rotate.png" 
     ],
     sale: true,
     originalPrice: 349.00,
@@ -32,9 +32,9 @@ export const products = [
     brand: "Asetek",
     category: "Steering Wheel",
     images: [
-      "public/Asetek Invicta Formula Wheel/asetek-racing-invicta-steering-wheel-front.png",
-      "public/Asetek Invicta Formula Wheel/Asetek-Invicta-Formula-Steering-wheel-front2.png",
-      "public/Asetek Invicta Formula Wheel/Asetek-Invicta-Wheel-back.png"
+      "/Asetek Invicta Formula Wheel/asetek-racing-invicta-steering-wheel-front.png",
+      "/Asetek Invicta Formula Wheel/Asetek-Invicta-Formula-Steering-wheel-front2.png",
+      "/Asetek Invicta Formula Wheel/Asetek-Invicta-Wheel-back.png"
     ],
     sale: false,
   },
@@ -45,9 +45,9 @@ export const products = [
     brand: "Cube Controls",
     category: "Steering Wheel",
     images: [
-      "public/Cube Controls F-Core/cube front.png",
-      "public/Cube Controls F-Core/cube back.png",
-      "public/Cube Controls F-Core/cube down.png"
+      "/Cube Controls F-Core/cube front.png",
+      "/Cube Controls F-Core/cube back.png",
+      "/Cube Controls F-Core/cube down.png"
     ],
     sale: false,
   },
@@ -58,9 +58,9 @@ export const products = [
     brand: "Fanatec",
     category: "Steering Wheel",
     images: [
-      "public/Fanatec BMW M4 GT3/P_SW_BMW_GT3_H-01.png",
-      "public/Fanatec BMW M4 GT3/P_SW_BMW_GT3_H-03.png",
-      "public/Fanatec BMW M4 GT3/P_SW_BMW_GT3_H-04.png"
+      "/Fanatec BMW M4 GT3/P_SW_BMW_GT3_H-01.png",
+      "/Fanatec BMW M4 GT3/P_SW_BMW_GT3_H-03.png",
+      "/Fanatec BMW M4 GT3/P_SW_BMW_GT3_H-04.png"
     ],
     sale: false,
   },
